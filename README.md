@@ -1,44 +1,49 @@
-<img src="./route.gif" width="100%" alt="Rashmika Navod — Backend developer in Gampaha, Sri Lanka. C# and .NET, Java and Spring Boot.">
+<img src="./route.gif" width="100%" alt="Rashmika Navod | Backend Developer | Java, Spring Boot, C# and .NET | Open to work">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rashmikanv/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:rashmika.nv@gmail.com"><strong>Email me</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/rashmikaNavod?tab=repositories"><strong>Browse my repositories ↗</strong></a>
+  <a href="https://www.linkedin.com/in/d-rashmika-n/"><img src="https://img.shields.io/badge/LinkedIn-Connect-ff997f?style=for-the-badge&labelColor=211b3b" alt="Connect on LinkedIn"></a>
+  <a href="mailto:rashmika.nv@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-cbb0ff?style=for-the-badge&labelColor=211b3b" alt="Email Rashmika"></a>
+  <img src="https://komarev.com/ghpvc/?username=rashmikaNavod&label=Profile%20views&color=b94c72&style=for-the-badge" alt="Profile views">
 </p>
 
-I build **REST APIs and real-time applications** with C# and Java. I also design maps, so one of my favorite problems is turning a stream of location updates into something a passenger can use to catch a bus.
+## 👋 Hey, I'm Rashmika
 
-## Selected projects
+I'm a backend developer from **Sri Lanka**. I build REST APIs with **Java and Spring Boot** and **C# and .NET**. I also design maps, so when I built a bus tracker, I wanted passengers to see where their bus was and talk to people on the same route.
 
-### Bank statement auditor
-`C#` `.NET` `MCP` `Gemini API` `xUnit`
+- 🌱 I'm learning how to deploy microservices with **Docker** and **Google Cloud**.
+- 🧪 I'm exploring how AI assistants can use **MCP** tools to work with local files safely.
+- 💬 I'm open to **backend developer roles**. [Let's talk →](https://www.linkedin.com/in/d-rashmika-n/)
 
-I built a read-only MCP server that lets an AI assistant check CSV bank statements. The assistant calls tools to calculate totals, categorize transactions and flag duplicates. The server validates file paths before opening a statement. I wrote unit tests for those checks and the audit calculations.
+## 🧰 Languages & tools
 
-### Crowdsourced bus tracker
-`Java` `Spring Boot` `MySQL` `WebSockets` `Mapbox`
+**Backend & data**
 
-Passengers can follow live bus locations on a map and share updates in chat rooms that reset each day. I built the REST APIs, used WebSockets for chat and set up separate permissions for passengers, staff and administrators.
+<img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,python,fastapi,nodejs,express,mysql,postgres,mongodb&theme=dark&perline=6" alt="Java, Spring, C#, .NET, Python, FastAPI, Node.js, Express, MySQL, PostgreSQL, MongoDB">
 
-### Library management app
-`MongoDB` `Express.js` `React` `Node.js` `Nodemailer`
+**Web & mobile**
 
-Library staff can search the catalog, manage reader records and track loans from checkout to return. The app keeps a lending history and emails readers when books are overdue.
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,flutter&theme=dark" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Flutter">
 
-### Mobile wallet UI
-`Flutter` `Dart` `Material Design`
+**Cloud, workflow & design**
 
-I'm building a dark-themed wallet dashboard with reusable widgets. Nested navigation connects transfers and notifications, with small rotation and scale animations on the tab icons.
+<img src="https://skillicons.dev/icons?i=docker,gcp,githubactions,git,postman,ai&theme=dark" alt="Docker, Google Cloud, GitHub Actions, Git, Postman, Adobe Illustrator">
 
-## My toolkit
+## 🚀 Featured projects
 
-| Area | Technologies |
+| Project | What I built |
 | :--- | :--- |
-| Backend | ASP.NET Core · Spring Boot · FastAPI · Express.js |
-| Data | PostgreSQL · MySQL · MongoDB · Entity Framework Core · Hibernate |
-| AI & automation | Model Context Protocol · Microsoft.Extensions.AI · Gemini API · n8n |
-| Testing & delivery | xUnit · Postman · Docker · GitHub Actions · Git |
+| **Real-time bus tracker** <br> `Spring Boot` `WebSockets` | A live Mapbox view of crowdsourced bus locations, with passenger chat rooms that reset each day. |
+| **Bank statement auditor** <br> `.NET` `MCP` `Gemini` | A read-only server that checks CSV file paths, totals transactions and flags duplicates. I tested the checks with xUnit. |
+| **Library manager** <br> `MERN` `Nodemailer` | A dashboard for staff to track loans and returns, with automatic email reminders for overdue books. |
+| **Mobile wallet UI** <br> `Flutter` `Dart` | A dark-themed dashboard with reusable widgets and animated navigation for transfers and notifications. |
 
----
+[**Explore my repositories →**](https://github.com/rashmikaNavod?tab=repositories)
 
-**Outside the code** &nbsp; I design farm, travel and lake maps at Mapdeviser using Illustrator and InDesign.
+## ⚡ GitHub activity
+
+<p align="center">
+  <a href="https://github.com/rashmikaNavod?tab=overview"><img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rashmikaNavod&theme=dracula" alt="Rashmika's GitHub contribution activity"></a>
+  <br>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rashmikaNavod&theme=dracula" alt="GitHub statistics">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rashmikaNavod&theme=dracula" alt="Repositories by language">
+</p>
